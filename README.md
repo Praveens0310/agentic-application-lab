@@ -17,6 +17,6 @@ skill set honestly — **not production experience, no live LLM call**.
   answer containment.
 - **pytest + CI**: `test_agent.py` (graph routing, schema validation, unsafe-input
   rejection, retrieval ranking, golden pass-rate gate) and
-  `.github/workflows/ci.yml` running tests + the evaluation gate on every push.
+  `docs/github-actions-ci.yml` (move to `.github/workflows/ci.yml` to activate; authored workflow runs tests + the evaluation gate on every push — activation pending GitHub `workflow` token scope).
 
 Run: `pip install -r requirements.txt && python -m pytest -q && python agent.py`
