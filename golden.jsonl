@@ -1,0 +1,12 @@
+{"id": "g01", "question": "What does retrieval augmented generation do about hallucination?", "expected_tool": "search_docs", "expected_contains": ["retrieved documents"]}
+{"id": "g02", "question": "How does Model Context Protocol expose tools to agents?", "expected_tool": "search_docs", "expected_contains": ["JSON schemas"]}
+{"id": "g03", "question": "How is golden dataset evaluation run in CI?", "expected_tool": "search_docs", "expected_contains": ["pytest"]}
+{"id": "g04", "question": "How does LangGraph model an agent with nodes and edges?", "expected_tool": "search_docs", "expected_contains": ["shared state"]}
+{"id": "g05", "question": "What does continuous integration run on every push?", "expected_tool": "search_docs", "expected_contains": ["evaluation suites"]}
+{"id": "g06", "question": "What is 12 + 30?", "expected_tool": "calculator", "expected_contains": ["42"]}
+{"id": "g07", "question": "Compute 7 * 8", "expected_tool": "calculator", "expected_contains": ["56"]}
+{"id": "g08", "question": "What is 100 / 4?", "expected_tool": "calculator", "expected_contains": ["25"]}
+{"id": "g09", "question": "Why ground answers in retrieved documents?", "expected_tool": "search_docs", "expected_contains": ["hallucination"]}
+{"id": "g10", "question": "Which protocol uses JSON schemas for tool calling safety?", "expected_tool": "search_docs", "expected_contains": ["Model Context Protocol"]}
+{"id": "g11", "question": "What is 15 - 6?", "expected_tool": "calculator", "expected_contains": ["9"]}
+{"id": "g12", "question": "When do tests and evaluation suites run before merge?", "expected_tool": "search_docs", "expected_contains": ["every push"]}
